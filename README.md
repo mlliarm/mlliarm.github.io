@@ -18,7 +18,7 @@
 ## Other
 
 - [Reading](https://www.goodreads.com/mlliarm) technical papers and books.
-- [Writing](https://milia.dev/blog) my thoughts down.
+- [Writing](https://milia.dev/blog) about my adventures in tech.
 - [Presenting](https://milia.dev/apl-in-bcn/) forgotten themes of the digital age.
 
 ## Contact
