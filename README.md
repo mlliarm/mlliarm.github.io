@@ -4,7 +4,7 @@
 
 - A [math](https://www.math.upatras.gr/en/) (MSc) and [physics](https://www.physics.uoc.gr/en) (BSc) graduate that works in tech. 
 - Currently: a Support Engineer (L5) at [Elastic](https://elastic.co).
-- Previously: a DevOps engineer at Schwartz IT, a GCP Solutions Engineer (Data & Apigee) at Webhelp ES and a Backend & ML software engineer at InSyBio.
+- Always happy to learn new things.
 
 ## What
 
